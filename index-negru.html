@@ -593,8 +593,12 @@
       <p class="entry-sub">Pentru cine are o afacere, un brand personal sau lucrează în network.</p>
 
       <div id="entry-form-wrap">
-        <p class="entry-text">Între 1 și 24 decembrie, în fiecare zi se deschide o fereastră nouă: un cadou, un pas mic sau un prompt gata de folosit. Lasă-ți adresa de email și intră în castel.</p>
+        <p class="entry-text">Între 1 și 24 decembrie, în fiecare zi se deschide o fereastră nouă: un cadou, un pas mic sau un prompt gata de folosit. Lasă-ți prenumele și adresa de email și intră în castel.</p>
         <form id="entry-form" novalidate>
+          <div class="field">
+            <label for="nume">Prenumele tău</label>
+            <input id="nume" name="nume" type="text" autocomplete="given-name" autocapitalize="words" placeholder="de ex. Maria" maxlength="60" required>
+          </div>
           <div class="field">
             <label for="email">Adresa ta de email</label>
             <input id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="nume@exemplu.ro" required>
@@ -1019,6 +1023,7 @@
     var TEST_MODE = params.get("test") === "1" || NOT_CONFIGURED;
     var KEY_SIGNED = "geo24_inscris";
     var KEY_OPENED = "geo24_deschise";
+    var KEY_NAME = "geo24_nume";
     var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     function store(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* indisponibil */ } }
@@ -1451,7 +1456,8 @@
       body.innerHTML = "";
       var type = TYPES[data.tip] || TYPES.pas;
 
-      if (data.zi === 1) body.appendChild(el("p", "card-welcome", "Bine ai venit în castel"));
+      var numeSalvat = load(KEY_NAME);
+      if (data.zi === 1) body.appendChild(el("p", "card-welcome", numeSalvat ? "Bine ai venit în castel, " + numeSalvat : "Bine ai venit în castel"));
       if (data.zi === 24) body.appendChild(el("p", "card-welcome", "Ultima fereastră, cea din turn"));
 
       body.appendChild(el("p", "card-fraza", data.fraza));
@@ -1619,8 +1625,14 @@
 
     $("entry-form").addEventListener("submit", function (e) {
       e.preventDefault();
-      var form = e.target, input = $("email"), msg = $("form-msg"), btn = $("entry-submit");
+      var form = e.target, input = $("email"), nameInput = $("nume"), msg = $("form-msg"), btn = $("entry-submit");
       msg.textContent = "";
+      var nume = nameInput.value.trim();
+      if (!nume) {
+        msg.textContent = "Te rog să-ți scrii prenumele.";
+        nameInput.focus();
+        return;
+      }
       if (!input.value.trim() || !input.checkValidity()) {
         msg.textContent = "Te rog să scrii o adresă de email validă.";
         input.focus();
@@ -1632,6 +1644,8 @@
         .then(function (res) {
           if (!res.ok) throw new Error("Formspree " + res.status);
           store(KEY_SIGNED, "1");
+          store(KEY_NAME, nume);
+          $("thanks-title").textContent = "Mulțumesc, " + nume + "! ✨";
           $("entry-form-wrap").hidden = true;
           $("entry-thanks").hidden = false;
           $("thanks-title").focus();
