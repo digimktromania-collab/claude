@@ -495,6 +495,7 @@
       border: 1px dashed var(--line);
       border-radius: 14px;
     }
+    .prompt-title { margin: 20px 0 6px; font-family: var(--font-serif); font-size: 1.25rem; font-weight: 600; color: var(--gold-text); }
     .card-actions { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 4px; }
     .card-action { margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--glow-2); font-size: .92rem; }
     .card-action strong { display: block; margin-bottom: 4px; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-text); }
@@ -786,14 +787,26 @@
         teaser: "Primul tău video de 30 de secunde"
       },
       {
-        zi: 9, tip: "cadou",
-        titlu: "Un mic truc Canva",
-        fraza: "Un detaliu mic poate face un design să respire.",
-        text: "Un tutorial scurt, de maximum 3 minute, cu un truc Canva care îți scurtează timpul de lucru și face designurile mai aerisite.",
-        link: "#", // ⚠️ înlocuiește cu linkul tutorialului video
-        buton: "Urmărește tutorialul (3 minute)",
-        actiune: "Deschide un design mai vechi și aplică trucul pe el.",
-        teaser: "Un truc Canva de 3 minute"
+        zi: 9, tip: "prompt",
+        titlu: "Imagini, carusele și publicul tău",
+        fraza: "Conținutul bun începe cu oamenii, nu cu algoritmul.",
+        text: "Azi primești trei prompturi gata de copiat, pe care le adaptezi la nișa ta: unul pentru imagini, unul pentru carusele și unul ca să-ți cunoști mai bine publicul. Completează parantezele și trimite-le asistentului tău AI.\n\nPromptul pentru imagini funcționează în instrumentele AI care creează imagini. Celelalte două merg în orice asistent AI de text.",
+        prompturi: [
+          {
+            titlu: "1. O imagine pentru postarea ta",
+            text: "Creează o imagine pentru o postare pe rețelele sociale.\n- Domeniul meu: [nișa ta]\n- Publicul meu: [cine sunt oamenii pe care îi ajuți]\n- Mesajul postării: [ideea principală, într-o propoziție]\n- Stil vizual: [de ex. elegant și minimalist / cald și natural / luminos și modern]\n- Culorile brandului meu: [culorile tale]\n- Format: [pătrat 1:1 / vertical 4:5 / poveste 9:16]\n\nFără text în imagine. Lasă spațiu liber pentru titlu în [partea de sus / partea de jos]. Fără logouri, mărci reale sau persoane cunoscute. Lumină naturală, compoziție simplă și aerisită."
+          },
+          {
+            titlu: "2. Un carusel pentru nișa ta",
+            text: "Creează-mi un carusel de 7 pagini despre [subiectul tău], pentru [publicul tău], în nișa [nișa ta].\n- Pagina 1: un titlu care atrage atenția, fără promisiuni exagerate.\n- Paginile 2–6: câte o idee pe pagină, maximum 25 de cuvinte, cu un exemplu concret.\n- Pagina 7: un scurt rezumat și un îndemn blând (salvează, scrie-mi, pune o întrebare).\n\nPentru fiecare pagină propune și o idee de imagine sau de element vizual. Ton: [cald / profesionist / jucăuș]. Fără clișee, fără informații inventate. În limba română."
+          },
+          {
+            titlu: "3. Cercetarea publicului tău",
+            text: "Vreau să-mi înțeleg mai bine publicul. Lucrez în nișa [nișa ta] și ajut [pe cine ajuți] cu [ce oferi].\n\nTe rog:\n1) descrie 3 tipuri de oameni din publicul meu: situația lor, ce își doresc, de ce se tem și ce au încercat deja;\n2) scrie 15 întrebări pe care și le pun înainte să ceară ajutor sau să cumpere;\n3) listează cuvintele și expresiile pe care le folosesc când își descriu problema;\n4) propune 5 întrebări pentru povești scurte (stories) sau sondaje, ca să verific aceste idei cu oamenii mei reali.\n\nMarchează clar ce sunt presupuneri și ce sunt fapte. În limba română."
+          }
+        ],
+        actiune: "Începe cu promptul de cercetare. Răspunsurile lui îți dau subiectele pentru imagini și carusele.",
+        teaser: "Trei prompturi: imagini, carusele și publicul tău"
       },
       {
         zi: 10, tip: "prompt",
@@ -1504,20 +1517,29 @@
         a.rel = "noopener";
         actions.appendChild(a);
       }
-      if (data.prompt) {
-        var box = el("div", "prompt-box", data.prompt);
+      function addPrompt(container, text, buttonHolder) {
+        var box = el("div", "prompt-box", text);
         box.setAttribute("aria-label", "Textul promptului");
-        body.appendChild(box);
+        container.appendChild(box);
         var copy = el("button", "btn", "Copiază promptul");
         copy.type = "button";
         copy.addEventListener("click", function () {
-          copyText(data.prompt).then(function (ok) {
+          copyText(text).then(function (ok) {
             copy.textContent = ok ? "Copiat! ✨" : "Selectează textul și copiază-l";
             toast(ok ? "Promptul e copiat. Lipește-l în asistentul tău AI." : "Nu am putut copia automat. Selectează textul manual.");
             setTimeout(function () { copy.textContent = "Copiază promptul"; }, 2400);
           });
         });
-        actions.appendChild(copy);
+        buttonHolder.appendChild(copy);
+      }
+      if (data.prompt) addPrompt(body, data.prompt, actions);
+      if (data.prompturi) {
+        data.prompturi.forEach(function (pr) {
+          body.appendChild(el("h3", "prompt-title", pr.titlu));
+          var holder = el("div", "card-actions");
+          addPrompt(body, pr.text, holder);
+          body.appendChild(holder);
+        });
       }
       if (actions.childNodes.length) body.appendChild(actions);
 
