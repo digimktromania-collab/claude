@@ -1612,6 +1612,29 @@
       list.forEach(function (b, i) { setTimeout(function () { b.classList.remove("off"); }, reduceMotion ? 0 : 500 + i * 110); });
     }
 
+    /* ───────── Trimiterea înscrierii către Formspree ───────── */
+    var KEY_PENDING = "geo24_inscriere_netrimisa";
+    function sendSignup(nume, email) {
+      var fd = new FormData();
+      fd.append("nume", nume);
+      fd.append("email", email);
+      fd.append("_subject", "Înscriere nouă · 24 de daruri digitale cu Geo");
+      return fetch(FORMSPREE_ENDPOINT, { method: "POST", body: fd, headers: { "Accept": "application/json" } })
+        .then(function (res) {
+          if (res.ok) return "ok";
+          return (res.status >= 400 && res.status < 500 && res.status !== 429) ? "invalid" : "retry";
+        })
+        .catch(function () { return "retry"; });
+    }
+    (function retryPending() {
+      var pending = null;
+      try { pending = JSON.parse(load(KEY_PENDING) || "null"); } catch (e) { pending = null; }
+      if (!pending || !pending.email) return;
+      sendSignup(pending.nume || "", pending.email).then(function (result) {
+        if (result !== "retry") { try { localStorage.removeItem(KEY_PENDING); } catch (e) { /* indisponibil */ } }
+      });
+    })();
+
     /* ───────── Ecranul de intrare ───────── */
     var entry = $("entry");
     function showEntry() {
@@ -1642,24 +1665,31 @@
       }
       btn.disabled = true;
       btn.textContent = "Se deschide castelul…";
-      fetch(FORMSPREE_ENDPOINT, { method: "POST", body: new FormData(form), headers: { "Accept": "application/json" } })
-        .then(function (res) {
-          if (!res.ok) throw new Error("Formspree " + res.status);
-          store(KEY_SIGNED, "1");
-          store(KEY_NAME, nume);
-          $("thanks-title").textContent = "Mulțumesc, " + nume + "! ✨";
-          $("entry-form-wrap").hidden = true;
-          $("entry-thanks").hidden = false;
-          $("thanks-title").focus();
-          var r = $("thanks-title").getBoundingClientRect();
-          particles(r.left + r.width / 2, r.top + r.height / 2, 30, 160, 1100);
-        })
-        .catch(function () {
-          msg.textContent = "Nu s-a putut trimite. Verifică conexiunea și încearcă din nou.";
+      function welcomeIn() {
+        store(KEY_SIGNED, "1");
+        store(KEY_NAME, nume);
+        $("thanks-title").textContent = "Mulțumesc, " + nume + "! ✨";
+        $("entry-form-wrap").hidden = true;
+        $("entry-thanks").hidden = false;
+        $("thanks-title").focus();
+        var r = $("thanks-title").getBoundingClientRect();
+        particles(r.left + r.width / 2, r.top + r.height / 2, 30, 160, 1100);
+      }
+      var email = input.value.trim();
+      sendSignup(nume, email).then(function (result) {
+        if (result === "invalid") {
+          msg.textContent = "Adresa de email pare greșită. Verific-o și încearcă din nou.";
           btn.disabled = false;
           btn.textContent = "Deschide castelul ✦";
-        });
+          return;
+        }
+        // „ok” sau problemă de conexiune: persoana intră oricum în castel;
+        // la o problemă de conexiune, înscrierea se retrimite automat la următoarea vizită.
+        if (result === "retry") store(KEY_PENDING, JSON.stringify({ nume: nume, email: email }));
+        welcomeIn();
+      });
     });
+
     $("enter-castle").addEventListener("click", hideEntry);
     $("test-skip").addEventListener("click", hideEntry);
 
