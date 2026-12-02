@@ -1650,7 +1650,7 @@
       return fetch(FORMSPREE_ENDPOINT, { method: "POST", body: fd, headers: { "Accept": "application/json" } })
         .then(function (res) {
           if (res.ok) return "ok";
-          return (res.status >= 400 && res.status < 500 && res.status !== 429) ? "invalid" : "retry";
+          return res.status === 422 ? "invalid" : "retry"; // doar email invalid oprește; limită depășită sau eroare = intră oricum
         })
         .catch(function () { return "retry"; });
     }
