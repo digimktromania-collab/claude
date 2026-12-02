@@ -667,6 +667,12 @@
        ═══════════════════════════════════════════════════════════════ */
     var FORMSPREE_ENDPOINT = "https://formspree.io/f/mbgonogr";
 
+    /* ═══════════════════════════════════════════════════════════════
+       ⚠️  GOOGLE SHEETS: lipește aici linkul aplicației web (se termină cu /exec).
+       Cât timp e gol, înscrierile merg la Formspree (de mai sus).
+       ═══════════════════════════════════════════════════════════════ */
+    var SHEETS_ENDPOINT = "";
+
     /* Fereastra 1 se deschide pe 1 decembrie 2026 … fereastra 24 pe 24 decembrie 2026 */
     var YEAR = 2026;
 
@@ -1642,6 +1648,17 @@
     /* ───────── Trimiterea înscrierii către Formspree ───────── */
     var KEY_PENDING = "geo24_inscriere_netrimisa";
     function sendSignup(nume, email) {
+      if (SHEETS_ENDPOINT) {
+        // Google Sheets: trimitere simplă (fără preflight); răspunsul nu poate fi citit,
+        // deci orice trimitere ajunsă la Google e considerată reușită.
+        var body = new URLSearchParams();
+        body.append("nume", nume);
+        body.append("email", email);
+        body.append("pagina", location.href.split("?")[0]);
+        return fetch(SHEETS_ENDPOINT, { method: "POST", mode: "no-cors", body: body })
+          .then(function () { return "ok"; })
+          .catch(function () { return "retry"; });
+      }
       var fd = new FormData();
       fd.append("nume", nume);
       fd.append("email", email);
