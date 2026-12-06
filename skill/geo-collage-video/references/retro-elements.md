@@ -33,7 +33,7 @@ In code: `<Element id={20} w={300}/>`, `<Retro id={233} x y w anim="pop" at={…
   logos (279, 285, 288, 289) in Claude content.
 
 ## Recipes (kit.tsx)
-- **E-mail → birds** (her favourite example): `<BurstFrom source={20} sourceW={320} x={380} y={420}
+- **E-mail → birds** (one example Geo gave of the idea — not a rule; invent the fitting gesture for each topic): `<BurstFrom source={20} sourceW={320} x={380} y={420}
   flyers={[16, 13, 16]} at={rel(T("e-mail"), start)} />` + `<Sfx type="paper" at={T("e-mail")} />` +
   `<Sfx type="flutter" at={T("e-mail") + 0.35} />`. Envelope 10/15 + paper plane 107 also works.
 - **Notification**: bell 233 `anim="pop"` beside the panel card, slight shake, `notify` sound.
@@ -44,6 +44,7 @@ In code: `<Element id={20} w={300}/>`, `<Retro id={233} x y w anim="pop" at={…
 - **Academia / learning CTA**: graduation cap 112 dropping onto the CTA card + `stamp`.
 
 ## Rules
+- The recipes are examples. For each accent, ask: what would this object naturally DO when she says the word? (open, fly, ring, drop, stamp, unlock…) and animate that.
 - Match meaning; if nothing in the catalog fits, use no element (the kit graphics are enough).
 - Size: 180-360 px wide in the panel; 140-260 px above the head.
 - Retro elements sit **beside** kit cards, not on top of text. Keep the beige panel breathing.

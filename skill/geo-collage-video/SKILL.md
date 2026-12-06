@@ -17,8 +17,8 @@ Romanian. Never publish; deliver the MP4 (and the project on request).
   face whole in the lower window. Personal moments (hook, "e simplu", CTA, outro) are full screen with graphics only
   above her head or on her chest.
 - **Sounds that mean something** (logo sting, notification, typing, mouse click, success, birds' wings…). No random sounds.
-- **Retro Canva elements only as accents** (≈1 every 10-15 s, never as a collage). E.g. talking about e-mail →
-  her vintage envelope opens and little birds fly out of it. Her old collage/paper-label style felt "cheap"; do not go back to it.
+- **Retro Canva elements only as accents** (≈1 every 10-15 s, never as a collage). E.g. (her example, not a rule)
+  talking about e-mail → her vintage envelope opens and little birds fly out of it. Invent the fitting gesture per topic. Her old collage/paper-label style felt "cheap"; do not go back to it.
 - **No blur/fog on her face**, even if lip sync is imperfect. Imperfect sync usually comes from WhatsApp compression:
   ask her to send the original file from the phone gallery, not via WhatsApp. The prep step converts to constant 30 fps.
 - Brand palette: **beige + orange** first, then green, black, gold (tokens in `template/src/lib.ts`).
