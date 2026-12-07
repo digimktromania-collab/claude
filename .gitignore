@@ -1,3 +1,8 @@
 reels/public/academia/source.mp4
 reels/public/academia/person.webm
 skill-test/
+reels-geo/*/node_modules/
+reels-geo/*/public/source.mp4
+reels-geo/*/public/elements/
+reels-geo/*/work/voice16k.wav
+reels-geo/*/out/
