@@ -1,0 +1,17 @@
+{
+  "fixes": {"37": "dă-mi", "38": "", "69": "La", "78": "magnet.", "79": "După", "152": "strategia",
+            "169": "Adu-ți", "170": "", "171": "aminte:", "176": "", "177": "Deșteaptă-te,", "178": "române!"},
+  "blocks": [
+    {"name": "hook", "mode": "full", "from": 0, "to": 25},
+    {"name": "bad_prompt", "mode": "split", "from": 26, "to": 44},
+    {"name": "context", "mode": "split", "from": 45, "to": 68},
+    {"name": "goals", "mode": "split", "from": 69, "to": 78},
+    {"name": "one_idea", "mode": "split", "from": 79, "to": 92},
+    {"name": "perspectives", "mode": "split", "from": 93, "to": 124},
+    {"name": "decide", "mode": "full", "from": 125, "to": 155},
+    {"name": "cta", "mode": "full", "from": 156, "to": 168},
+    {"name": "outro", "mode": "full", "from": 169, "to": 178, "captions": false}
+  ],
+  "keywords": ["creativitate.", "strategie.", "publicul", "ajung", "vânzare,", "magnet.", "singură", "perspective",
+               "tutorial", "greșeală", "exemplu", "comparație,", "răspuns", "decidă", "împreună.", "cadou,"]
+}
