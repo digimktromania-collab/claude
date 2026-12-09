@@ -1,0 +1,995 @@
+{
+ "language": "ro",
+ "words": [
+  {
+   "text": "Creezi",
+   "start": 0.0,
+   "end": 0.74,
+   "prob": 0.908
+  },
+  {
+   "text": "imagini",
+   "start": 0.74,
+   "end": 1.16,
+   "prob": 0.998
+  },
+  {
+   "text": "cu",
+   "start": 1.16,
+   "end": 1.26,
+   "prob": 0.999
+  },
+  {
+   "text": "inteligență",
+   "start": 1.26,
+   "end": 1.78,
+   "prob": 0.972
+  },
+  {
+   "text": "artificială?",
+   "start": 1.78,
+   "end": 2.42,
+   "prob": 0.999
+  },
+  {
+   "text": "Iată",
+   "start": 2.46,
+   "end": 2.76,
+   "prob": 0.999
+  },
+  {
+   "text": "ce",
+   "start": 2.76,
+   "end": 2.82,
+   "prob": 0.998
+  },
+  {
+   "text": "s",
+   "start": 2.82,
+   "end": 2.94,
+   "prob": 0.998
+  },
+  {
+   "text": "-a",
+   "start": 2.94,
+   "end": 3.06,
+   "prob": 1.0
+  },
+  {
+   "text": "schimbat",
+   "start": 3.06,
+   "end": 3.44,
+   "prob": 1.0
+  },
+  {
+   "text": "în",
+   "start": 3.44,
+   "end": 3.6,
+   "prob": 0.991
+  },
+  {
+   "text": "instrumentul",
+   "start": 3.6,
+   "end": 4.14,
+   "prob": 1.0
+  },
+  {
+   "text": "gratuit",
+   "start": 4.14,
+   "end": 4.4,
+   "prob": 0.998
+  },
+  {
+   "text": "de",
+   "start": 4.4,
+   "end": 4.68,
+   "prob": 0.998
+  },
+  {
+   "text": "la",
+   "start": 4.68,
+   "end": 4.8,
+   "prob": 1.0
+  },
+  {
+   "text": "Google,",
+   "start": 4.8,
+   "end": 5.08,
+   "prob": 0.999
+  },
+  {
+   "text": "NanoBanana.",
+   "start": 5.28,
+   "end": 5.96,
+   "prob": 0.842
+  },
+  {
+   "text": "Îmi",
+   "start": 6.2,
+   "end": 6.76,
+   "prob": 0.518
+  },
+  {
+   "text": "aduc",
+   "start": 6.76,
+   "end": 7.0,
+   "prob": 0.993
+  },
+  {
+   "text": "aminte",
+   "start": 7.0,
+   "end": 7.32,
+   "prob": 0.997
+  },
+  {
+   "text": "când",
+   "start": 7.32,
+   "end": 7.54,
+   "prob": 0.92
+  },
+  {
+   "text": "a",
+   "start": 7.54,
+   "end": 7.58,
+   "prob": 0.997
+  },
+  {
+   "text": "fost",
+   "start": 7.58,
+   "end": 7.76,
+   "prob": 0.999
+  },
+  {
+   "text": "lansată.",
+   "start": 7.76,
+   "end": 8.5,
+   "prob": 0.997
+  },
+  {
+   "text": "Oh,",
+   "start": 8.5,
+   "end": 8.68,
+   "prob": 0.215
+  },
+  {
+   "text": "Doamne,",
+   "start": 8.72,
+   "end": 9.0,
+   "prob": 0.925
+  },
+  {
+   "text": "câte",
+   "start": 9.04,
+   "end": 9.24,
+   "prob": 0.986
+  },
+  {
+   "text": "halucinații",
+   "start": 9.24,
+   "end": 9.88,
+   "prob": 0.942
+  },
+  {
+   "text": "avea!",
+   "start": 9.88,
+   "end": 10.16,
+   "prob": 0.969
+  },
+  {
+   "text": "Aceasta",
+   "start": 10.28,
+   "end": 10.84,
+   "prob": 0.945
+  },
+  {
+   "text": "este",
+   "start": 10.84,
+   "end": 11.02,
+   "prob": 0.971
+  },
+  {
+   "text": "ultima",
+   "start": 11.02,
+   "end": 11.44,
+   "prob": 0.979
+  },
+  {
+   "text": "actualizare,",
+   "start": 11.44,
+   "end": 12.08,
+   "prob": 0.998
+  },
+  {
+   "text": "Split",
+   "start": 12.12,
+   "end": 12.38,
+   "prob": 0.905
+  },
+  {
+   "text": "into",
+   "start": 12.38,
+   "end": 12.68,
+   "prob": 0.739
+  },
+  {
+   "text": "layers,",
+   "start": 12.68,
+   "end": 13.56,
+   "prob": 0.412
+  },
+  {
+   "text": "și",
+   "start": 13.88,
+   "end": 14.04,
+   "prob": 0.975
+  },
+  {
+   "text": "anume",
+   "start": 14.04,
+   "end": 14.46,
+   "prob": 0.995
+  },
+  {
+   "text": "exact",
+   "start": 14.46,
+   "end": 14.72,
+   "prob": 0.175
+  },
+  {
+   "text": "ca",
+   "start": 14.72,
+   "end": 14.9,
+   "prob": 0.993
+  },
+  {
+   "text": "și",
+   "start": 14.9,
+   "end": 14.96,
+   "prob": 0.938
+  },
+  {
+   "text": "Canva,",
+   "start": 14.96,
+   "end": 15.48,
+   "prob": 0.966
+  },
+  {
+   "text": "se",
+   "start": 15.56,
+   "end": 15.78,
+   "prob": 0.991
+  },
+  {
+   "text": "împarte",
+   "start": 15.78,
+   "end": 16.48,
+   "prob": 0.998
+  },
+  {
+   "text": "această",
+   "start": 16.48,
+   "end": 16.96,
+   "prob": 0.995
+  },
+  {
+   "text": "imagine",
+   "start": 16.96,
+   "end": 17.32,
+   "prob": 0.995
+  },
+  {
+   "text": "în",
+   "start": 17.32,
+   "end": 18.28,
+   "prob": 0.99
+  },
+  {
+   "text": "bucățele",
+   "start": 18.28,
+   "end": 18.82,
+   "prob": 0.998
+  },
+  {
+   "text": "mici",
+   "start": 18.82,
+   "end": 19.48,
+   "prob": 0.999
+  },
+  {
+   "text": "pe",
+   "start": 19.48,
+   "end": 19.88,
+   "prob": 0.841
+  },
+  {
+   "text": "care",
+   "start": 19.88,
+   "end": 20.06,
+   "prob": 1.0
+  },
+  {
+   "text": "le",
+   "start": 20.06,
+   "end": 20.24,
+   "prob": 0.999
+  },
+  {
+   "text": "poți",
+   "start": 20.24,
+   "end": 20.56,
+   "prob": 0.999
+  },
+  {
+   "text": "edita.",
+   "start": 20.56,
+   "end": 20.98,
+   "prob": 1.0
+  },
+  {
+   "text": "Și",
+   "start": 20.98,
+   "end": 21.42,
+   "prob": 0.041
+  },
+  {
+   "text": "iată",
+   "start": 21.42,
+   "end": 22.0,
+   "prob": 0.709
+  },
+  {
+   "text": "cum",
+   "start": 22.0,
+   "end": 23.22,
+   "prob": 0.948
+  },
+  {
+   "text": "funcționează.",
+   "start": 23.22,
+   "end": 24.02,
+   "prob": 0.991
+  },
+  {
+   "text": "De",
+   "start": 24.02,
+   "end": 24.1,
+   "prob": 0.973
+  },
+  {
+   "text": "exemplu,",
+   "start": 24.1,
+   "end": 24.54,
+   "prob": 1.0
+  },
+  {
+   "text": "hai",
+   "start": 24.54,
+   "end": 24.66,
+   "prob": 0.89
+  },
+  {
+   "text": "să",
+   "start": 24.66,
+   "end": 24.8,
+   "prob": 1.0
+  },
+  {
+   "text": "selectăm",
+   "start": 24.8,
+   "end": 25.34,
+   "prob": 0.999
+  },
+  {
+   "text": "soarele",
+   "start": 25.34,
+   "end": 25.9,
+   "prob": 0.994
+  },
+  {
+   "text": "și",
+   "start": 25.9,
+   "end": 26.0,
+   "prob": 0.964
+  },
+  {
+   "text": "în",
+   "start": 26.0,
+   "end": 26.14,
+   "prob": 0.978
+  },
+  {
+   "text": "partea",
+   "start": 26.14,
+   "end": 26.52,
+   "prob": 1.0
+  },
+  {
+   "text": "dreaptă",
+   "start": 26.52,
+   "end": 26.88,
+   "prob": 0.986
+  },
+  {
+   "text": "poți",
+   "start": 26.88,
+   "end": 27.12,
+   "prob": 0.998
+  },
+  {
+   "text": "să",
+   "start": 27.12,
+   "end": 27.28,
+   "prob": 1.0
+  },
+  {
+   "text": "selectezi",
+   "start": 27.28,
+   "end": 27.86,
+   "prob": 0.998
+  },
+  {
+   "text": "ce",
+   "start": 27.86,
+   "end": 28.22,
+   "prob": 0.268
+  },
+  {
+   "text": "culoare",
+   "start": 28.22,
+   "end": 29.36,
+   "prob": 0.999
+  },
+  {
+   "text": "să",
+   "start": 29.36,
+   "end": 29.52,
+   "prob": 0.962
+  },
+  {
+   "text": "aibă",
+   "start": 29.52,
+   "end": 29.7,
+   "prob": 0.988
+  },
+  {
+   "text": "acest",
+   "start": 29.7,
+   "end": 29.98,
+   "prob": 0.999
+  },
+  {
+   "text": "obiect,",
+   "start": 29.98,
+   "end": 30.44,
+   "prob": 0.999
+  },
+  {
+   "text": "unde",
+   "start": 30.48,
+   "end": 30.74,
+   "prob": 0.999
+  },
+  {
+   "text": "vrei",
+   "start": 30.74,
+   "end": 31.74,
+   "prob": 0.988
+  },
+  {
+   "text": "să",
+   "start": 31.74,
+   "end": 31.88,
+   "prob": 0.998
+  },
+  {
+   "text": "îl",
+   "start": 31.88,
+   "end": 32.02,
+   "prob": 0.492
+  },
+  {
+   "text": "miști,",
+   "start": 32.02,
+   "end": 32.28,
+   "prob": 0.993
+  },
+  {
+   "text": "pentru",
+   "start": 32.28,
+   "end": 32.44,
+   "prob": 0.997
+  },
+  {
+   "text": "că",
+   "start": 32.44,
+   "end": 32.58,
+   "prob": 0.999
+  },
+  {
+   "text": "poți",
+   "start": 32.58,
+   "end": 32.9,
+   "prob": 0.998
+  },
+  {
+   "text": "să",
+   "start": 32.9,
+   "end": 33.0,
+   "prob": 0.997
+  },
+  {
+   "text": "miști",
+   "start": 33.0,
+   "end": 33.32,
+   "prob": 0.999
+  },
+  {
+   "text": "obiectul",
+   "start": 33.32,
+   "end": 33.98,
+   "prob": 0.997
+  },
+  {
+   "text": "în",
+   "start": 33.98,
+   "end": 34.08,
+   "prob": 0.996
+  },
+  {
+   "text": "sus,",
+   "start": 34.08,
+   "end": 34.32,
+   "prob": 0.997
+  },
+  {
+   "text": "în",
+   "start": 34.38,
+   "end": 34.56,
+   "prob": 1.0
+  },
+  {
+   "text": "jos,",
+   "start": 34.56,
+   "end": 34.84,
+   "prob": 0.999
+  },
+  {
+   "text": "în",
+   "start": 34.88,
+   "end": 35.06,
+   "prob": 1.0
+  },
+  {
+   "text": "stânga,",
+   "start": 35.06,
+   "end": 35.42,
+   "prob": 0.992
+  },
+  {
+   "text": "în",
+   "start": 35.44,
+   "end": 35.58,
+   "prob": 0.997
+  },
+  {
+   "text": "dreapta.",
+   "start": 35.58,
+   "end": 35.96,
+   "prob": 0.999
+  },
+  {
+   "text": "La",
+   "start": 36.12,
+   "end": 36.56,
+   "prob": 0.995
+  },
+  {
+   "text": "fel",
+   "start": 36.56,
+   "end": 36.74,
+   "prob": 1.0
+  },
+  {
+   "text": "și",
+   "start": 36.74,
+   "end": 36.94,
+   "prob": 0.999
+  },
+  {
+   "text": "fundalul,",
+   "start": 36.94,
+   "end": 37.84,
+   "prob": 0.99
+  },
+  {
+   "text": "la",
+   "start": 37.92,
+   "end": 38.08,
+   "prob": 0.995
+  },
+  {
+   "text": "fel",
+   "start": 38.08,
+   "end": 38.26,
+   "prob": 1.0
+  },
+  {
+   "text": "și",
+   "start": 38.26,
+   "end": 38.44,
+   "prob": 1.0
+  },
+  {
+   "text": "cana",
+   "start": 38.44,
+   "end": 39.02,
+   "prob": 0.97
+  },
+  {
+   "text": "și",
+   "start": 39.02,
+   "end": 39.22,
+   "prob": 0.925
+  },
+  {
+   "text": "tot",
+   "start": 39.22,
+   "end": 39.34,
+   "prob": 0.999
+  },
+  {
+   "text": "așa",
+   "start": 39.34,
+   "end": 39.56,
+   "prob": 1.0
+  },
+  {
+   "text": "mai",
+   "start": 39.56,
+   "end": 39.68,
+   "prob": 0.999
+  },
+  {
+   "text": "departe.",
+   "start": 39.68,
+   "end": 40.18,
+   "prob": 1.0
+  },
+  {
+   "text": "Orice",
+   "start": 40.24,
+   "end": 40.68,
+   "prob": 0.985
+  },
+  {
+   "text": "element",
+   "start": 40.68,
+   "end": 41.02,
+   "prob": 1.0
+  },
+  {
+   "text": "poate",
+   "start": 41.02,
+   "end": 41.32,
+   "prob": 1.0
+  },
+  {
+   "text": "fi",
+   "start": 41.32,
+   "end": 41.5,
+   "prob": 0.997
+  },
+  {
+   "text": "editat",
+   "start": 41.5,
+   "end": 41.94,
+   "prob": 0.996
+  },
+  {
+   "text": "și",
+   "start": 41.94,
+   "end": 42.46,
+   "prob": 0.986
+  },
+  {
+   "text": "cu",
+   "start": 42.46,
+   "end": 42.58,
+   "prob": 0.996
+  },
+  {
+   "text": "un",
+   "start": 42.58,
+   "end": 42.7,
+   "prob": 0.997
+  },
+  {
+   "text": "prompt,",
+   "start": 42.7,
+   "end": 42.98,
+   "prob": 0.995
+  },
+  {
+   "text": "dar",
+   "start": 43.16,
+   "end": 43.32,
+   "prob": 1.0
+  },
+  {
+   "text": "bineînțeles",
+   "start": 43.32,
+   "end": 43.78,
+   "prob": 0.991
+  },
+  {
+   "text": "și",
+   "start": 43.78,
+   "end": 44.0,
+   "prob": 1.0
+  },
+  {
+   "text": "cu",
+   "start": 44.0,
+   "end": 44.22,
+   "prob": 1.0
+  },
+  {
+   "text": "editarea",
+   "start": 44.22,
+   "end": 45.08,
+   "prob": 1.0
+  },
+  {
+   "text": "manuală.",
+   "start": 45.08,
+   "end": 45.62,
+   "prob": 1.0
+  },
+  {
+   "text": "Este",
+   "start": 46.12,
+   "end": 46.56,
+   "prob": 0.994
+  },
+  {
+   "text": "o",
+   "start": 46.56,
+   "end": 46.72,
+   "prob": 1.0
+  },
+  {
+   "text": "actualizare",
+   "start": 46.72,
+   "end": 47.14,
+   "prob": 0.998
+  },
+  {
+   "text": "importantă,",
+   "start": 47.14,
+   "end": 47.8,
+   "prob": 1.0
+  },
+  {
+   "text": "pentru",
+   "start": 47.8,
+   "end": 47.98,
+   "prob": 1.0
+  },
+  {
+   "text": "că",
+   "start": 47.98,
+   "end": 48.14,
+   "prob": 0.999
+  },
+  {
+   "text": "acum",
+   "start": 48.14,
+   "end": 48.26,
+   "prob": 0.988
+  },
+  {
+   "text": "te",
+   "start": 48.26,
+   "end": 48.4,
+   "prob": 1.0
+  },
+  {
+   "text": "poți",
+   "start": 48.4,
+   "end": 48.62,
+   "prob": 1.0
+  },
+  {
+   "text": "inspira",
+   "start": 48.62,
+   "end": 49.04,
+   "prob": 1.0
+  },
+  {
+   "text": "în",
+   "start": 49.04,
+   "end": 49.14,
+   "prob": 0.999
+  },
+  {
+   "text": "mod",
+   "start": 49.14,
+   "end": 49.3,
+   "prob": 1.0
+  },
+  {
+   "text": "creativ.",
+   "start": 49.3,
+   "end": 49.92,
+   "prob": 1.0
+  },
+  {
+   "text": "Și",
+   "start": 49.92,
+   "end": 50.22,
+   "prob": 0.133
+  },
+  {
+   "text": "poți",
+   "start": 50.22,
+   "end": 50.44,
+   "prob": 0.999
+  },
+  {
+   "text": "modifica",
+   "start": 50.44,
+   "end": 50.82,
+   "prob": 1.0
+  },
+  {
+   "text": "design",
+   "start": 50.82,
+   "end": 51.1,
+   "prob": 0.831
+  },
+  {
+   "text": "-uri",
+   "start": 51.1,
+   "end": 51.34,
+   "prob": 0.985
+  },
+  {
+   "text": "care",
+   "start": 51.34,
+   "end": 51.48,
+   "prob": 0.998
+  },
+  {
+   "text": "nu",
+   "start": 51.48,
+   "end": 51.66,
+   "prob": 1.0
+  },
+  {
+   "text": "sunt",
+   "start": 51.66,
+   "end": 51.8,
+   "prob": 1.0
+  },
+  {
+   "text": "ale",
+   "start": 51.8,
+   "end": 51.94,
+   "prob": 0.972
+  },
+  {
+   "text": "tale,",
+   "start": 51.94,
+   "end": 52.16,
+   "prob": 0.997
+  },
+  {
+   "text": "repet,",
+   "start": 52.34,
+   "end": 52.72,
+   "prob": 0.994
+  },
+  {
+   "text": "fără",
+   "start": 52.9,
+   "end": 53.22,
+   "prob": 1.0
+  },
+  {
+   "text": "să",
+   "start": 53.22,
+   "end": 53.3,
+   "prob": 1.0
+  },
+  {
+   "text": "le",
+   "start": 53.3,
+   "end": 53.4,
+   "prob": 1.0
+  },
+  {
+   "text": "copiezi,",
+   "start": 53.4,
+   "end": 53.96,
+   "prob": 0.989
+  },
+  {
+   "text": "dar",
+   "start": 53.98,
+   "end": 54.08,
+   "prob": 0.999
+  },
+  {
+   "text": "în",
+   "start": 54.08,
+   "end": 54.28,
+   "prob": 0.999
+  },
+  {
+   "text": "culorile",
+   "start": 54.28,
+   "end": 54.64,
+   "prob": 0.978
+  },
+  {
+   "text": "brand",
+   "start": 54.64,
+   "end": 54.88,
+   "prob": 0.998
+  },
+  {
+   "text": "-ului",
+   "start": 54.88,
+   "end": 55.14,
+   "prob": 0.945
+  },
+  {
+   "text": "tău.",
+   "start": 55.14,
+   "end": 55.3,
+   "prob": 1.0
+  },
+  {
+   "text": "Fii",
+   "start": 55.4,
+   "end": 55.64,
+   "prob": 0.892
+  },
+  {
+   "text": "digital,",
+   "start": 55.64,
+   "end": 55.88,
+   "prob": 0.997
+  },
+  {
+   "text": "fii",
+   "start": 56.04,
+   "end": 56.24,
+   "prob": 0.997
+  },
+  {
+   "text": "geofi,",
+   "start": 56.24,
+   "end": 56.66,
+   "prob": 0.843
+  },
+  {
+   "text": "deșteaptă",
+   "start": 56.68,
+   "end": 57.4,
+   "prob": 0.993
+  },
+  {
+   "text": "-te",
+   "start": 57.4,
+   "end": 57.58,
+   "prob": 0.999
+  },
+  {
+   "text": "române!",
+   "start": 57.58,
+   "end": 58.48,
+   "prob": 0.922
+  }
+ ]
+}

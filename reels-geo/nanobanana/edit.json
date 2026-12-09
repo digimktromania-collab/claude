@@ -1,0 +1,16 @@
+{
+  "fixes": {"7": "s-a", "8": "", "16": "Nano Banana.", "33": "Split", "34": "into", "35": "layers,",
+            "140": "design-uri", "141": "", "155": "brandului", "156": "",
+            "161": "Geo,", "162": "Deșteaptă-te,", "163": ""},
+  "blocks": [
+    {"name": "hook", "mode": "full", "from": 0, "to": 16},
+    {"name": "memory", "mode": "full", "from": 17, "to": 28},
+    {"name": "layers", "mode": "full", "from": 29, "to": 53, "zoom": false},
+    {"name": "demo", "mode": "full", "from": 54, "to": 108, "zoom": false},
+    {"name": "prompt_manual", "mode": "full", "from": 109, "to": 123, "zoom": false},
+    {"name": "brand", "mode": "split", "from": 124, "to": 157},
+    {"name": "outro", "mode": "full", "from": 158, "to": 164, "captions": false}
+  ],
+  "keywords": ["inteligență", "gratuit", "halucinații", "Split", "layers,", "Canva,", "editat", "soarele", "culoare",
+               "fundalul,", "cana", "prompt,", "manuală.", "inspira", "copiezi,", "brandului"]
+}
