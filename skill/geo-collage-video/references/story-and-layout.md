@@ -15,6 +15,12 @@
 Cut: filler, false starts, sentences that point to another order ("Înainte de a-ți spune…"), half-sentences.
 Keep each block a full clause so jump cuts sound natural. Tell her what you removed.
 
+## Screen recordings / demos inside the video
+When part of her footage films a screen (an app demo), make that block `full` with `"zoom": false` and never split
+it (the panel would hide the UI). Keep the UI readable: only small labels in the top band (y 120-300: "① Selectezi
+un element"…), direction/arrow chips and a ring around what she names, placed from stills of that moment. Captions
+stay in the lower third. Face-only blocks before/after can use the panel as usual.
+
 ## Layout (1080x1920)
 - **Split mode**: beige panel 0-900 px (dotted texture, orange 8 px edge), slides down in 10 frames. Her face is
   moved into the lower window automatically (face track). Panel zones: chapter pill y≈140, content y 250-720,

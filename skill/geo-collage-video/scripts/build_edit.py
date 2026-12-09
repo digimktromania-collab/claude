@@ -10,6 +10,7 @@ PROJECT/edit.json:
   "blocks": [                                         # the story, in the NEW order; from/to = raw word indices, inclusive
     {"name": "hook", "mode": "full",  "from": 19, "to": 25},
     {"name": "idei", "mode": "split", "from": 35, "to": 42},
+    {"name": "demo", "mode": "full", "from": 60, "to": 120, "zoom": false},   # screen recording: no punch-in
     {"name": "outro","mode": "full",  "from": 200, "to": 207, "captions": false}
   ],
   "keywords": ["Apps.", "gratuit."]                    # words shown in italic serif in captions (exact text)
@@ -65,7 +66,7 @@ for b in E["blocks"]:
         if dur <= 0: continue
         SEG.append(dict(srcStart=tb / FPS, srcEnd=(tb + dur) / FPS, trimBefore=tb, from_=out_f, dur=dur, block=b["name"]))
         out_f += dur
-    blocks.append(dict(name=b["name"], mode=b["mode"], start=st / FPS, end=out_f / FPS, captions=b.get("captions", True), i=i, j=j))
+    blocks.append(dict(name=b["name"], mode=b["mode"], start=st / FPS, end=out_f / FPS, captions=b.get("captions", True), zoom=b.get("zoom", True), i=i, j=j))
 TOTAL = out_f
 
 def remap(t, block):
@@ -114,7 +115,7 @@ modes = []
 for b in blocks:
     if modes and modes[-1]["mode"] == b["mode"]: modes[-1]["end"] = b["end"]
     else: modes.append(dict(mode=b["mode"], start=b["start"], end=b["end"]))
-zooms = [dict(start=b["start"], end=b["end"], scale=1.06 if n % 2 == 0 else 1.10) for n, b in enumerate([b for b in blocks if b["mode"] == "full"])]
+zooms = [dict(start=b["start"], end=b["end"], scale=1.06 if n % 2 == 0 else 1.10) for n, b in enumerate([b for b in blocks if b["mode"] == "full" and b["zoom"]])]
 
 speech = []
 for w in words:
